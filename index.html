@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Τα έξοδά μου by Matista</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Τα έξοδά μου</h1>
+
+    <div class="container">
+        <input type="text" id="item" placeholder="Περιγραφή">
+        <input type="number" id="amount" placeholder="Ποσό (€)">
+        <button onclick="addExpense()">Προσθήκη</button>
+    </div>
+
+    <ul id="list"></ul>
+
+    <h2>Σύνολο: <span id="total">0</span> €</h2>
+
+    <button class="print-btn" onclick="window.print()">Εκτύπωση PDF</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
